@@ -1,0 +1,515 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nguyễn Tấn Thọ | TTHO - Danh thiếp cá nhân</title>
+
+<meta name="description" content="Website chính thức của Nguyễn Tấn Thọ - TTHO. Danh thiếp cá nhân, giới thiệu và thông tin liên hệ.">
+<meta name="keywords" content="Nguyễn Tấn Thọ, TTHO, danh thiếp cá nhân, công nghệ thông tin">
+<meta name="author" content="Nguyễn Tấn Thọ">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#080d18">
+
+<link rel="canonical" href="https://danhthiepcanhan.github.io/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Nguyễn Tấn Thọ | TTHO">
+<meta property="og:description" content="Danh thiếp cá nhân chính thức của Nguyễn Tấn Thọ.">
+<meta property="og:url" content="https://danhthiepcanhan.github.io/">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23080d18'/%3E%3Ctext x='50' y='70' font-size='65' text-anchor='middle' fill='%2380baff'%3ET%3C/text%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Nguyễn Tấn Thọ",
+  "url": "https://danhthiepcanhan.github.io/",
+  "email": "ngtantho2010@gmail.com",
+  "telephone": "+8470884717",
+  "jobTitle": "Sinh viên"
+}
+</script>
+
+<style>
+:root {
+  --bg: #080d18;
+  --surface: #111b2b;
+  --blue: #80baff;
+  --white: #f4f6fa;
+  --muted: #a0adbf;
+  --border: rgba(255,255,255,.09);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1080px;
+  margin: auto;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(8,13,24,.95);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+  min-height: 72px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+.logo span {
+  color: var(--blue);
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+nav a:hover {
+  color: var(--blue);
+}
+
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(
+    circle at 80% 40%,
+    rgba(54,125,200,.2),
+    transparent 45%
+  );
+}
+
+.hero-content {
+  padding: 90px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.eyebrow,
+.section-label {
+  color: var(--blue);
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: clamp(44px, 10vw, 85px);
+  line-height: 1.12;
+  letter-spacing: -3px;
+  margin-bottom: 25px;
+}
+
+h1 span {
+  color: var(--blue);
+}
+
+.intro {
+  max-width: 580px;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 35px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 23px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.primary {
+  background: var(--blue);
+  color: #080d18;
+}
+
+.secondary {
+  border: 1px solid #52647b;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+}
+
+.watermark {
+  position: absolute;
+  right: 3%;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: clamp(200px, 35vw, 430px);
+  font-weight: 900;
+  color: rgba(128,186,255,.035);
+  pointer-events: none;
+}
+
+section {
+  padding: 85px 0;
+  border-top: 1px solid var(--border);
+}
+
+h2 {
+  font-size: clamp(28px, 5vw, 40px);
+  margin-bottom: 28px;
+}
+
+.about-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.about-box p,
+.social-description {
+  color: var(--muted);
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.info-item {
+  padding: 18px;
+  background: rgba(255,255,255,.035);
+  border-radius: 7px;
+}
+
+.info-item small,
+.contact-card small {
+  display: block;
+  color: var(--blue);
+  font-size: 11px;
+  letter-spacing: 1px;
+  margin-bottom: 7px;
+}
+
+.info-item strong,
+.contact-card strong {
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.contact-card {
+  display: block;
+  padding: 25px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: .3s;
+}
+
+.contact-card:hover {
+  border-color: var(--blue);
+  transform: translateY(-4px);
+}
+
+.social-description {
+  margin-bottom: 25px;
+}
+
+footer {
+  padding: 35px 0;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+footer strong {
+  display: block;
+  color: var(--blue);
+  letter-spacing: 4px;
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.back-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  background: var(--blue);
+  color: #080d18;
+  border-radius: 50%;
+  font-size: 22px;
+  z-index: 50;
+}
+
+@media(max-width:650px) {
+  .navbar {
+    min-height: 65px;
+  }
+
+  nav {
+    gap: 10px;
+    font-size: 11px;
+  }
+
+  .hero {
+    min-height: 570px;
+  }
+
+  section {
+    padding: 65px 0;
+  }
+
+  .about-box {
+    padding: 22px;
+  }
+
+  .info-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width:380px) {
+  nav {
+    gap: 7px;
+    font-size: 10px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+    <a href="#home" class="logo">TT<span>HO.</span></a>
+
+    <nav aria-label="Điều hướng">
+      <a href="#home">Trang chủ</a>
+      <a href="#about">Giới thiệu</a>
+      <a href="#contact">Liên hệ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- TRANG CHỦ -->
+<section class="hero" id="home">
+  <div class="container hero-content">
+
+    <div class="eyebrow">
+      PERSONAL DIGITAL IDENTITY
+    </div>
+
+    <h1>
+      NGUYỄN<br>
+      <span>TẤN THỌ.</span>
+    </h1>
+
+    <p class="intro">
+      Xin chào! Tôi là Nguyễn Tấn Thọ,
+      hiện đang là sinh viên và có niềm
+      yêu thích với công nghệ thông tin.
+
+      Đây là không gian cá nhân của tôi,
+      nơi chia sẻ thông tin và kết nối
+      với mọi người trên Internet.
+    </p>
+
+    <div class="actions">
+      <a href="#about" class="button primary">
+        KHÁM PHÁ HỒ SƠ
+      </a>
+
+      <a href="#contact" class="button secondary">
+        LIÊN HỆ VỚI TÔI
+      </a>
+    </div>
+  </div>
+
+  <div class="watermark" aria-hidden="true">T</div>
+</section>
+
+<!-- GIỚI THIỆU -->
+<section id="about">
+  <div class="container">
+
+    <div class="section-label">01 / ABOUT ME</div>
+
+    <h2>Giới thiệu cá nhân</h2>
+
+    <div class="about-box">
+
+      <p>
+        Tôi là Nguyễn Tấn Thọ, hiện đang là sinh viên.
+        Tôi luôn quan tâm đến việc học tập, khám phá
+        kiến thức mới và phát triển kỹ năng của bản thân.
+
+        Tôi đặc biệt yêu thích công nghệ thông tin
+        và mong muốn từng bước xây dựng hành trình
+        phát triển của mình trong thế giới số.
+      </p>
+
+      <div class="info-grid">
+
+        <div class="info-item">
+          <small>HỌ VÀ TÊN</small>
+          <strong>Nguyễn Tấn Thọ</strong>
+        </div>
+
+        <div class="info-item">
+          <small>CHỨC DANH</small>
+          <strong>Sinh viên</strong>
+        </div>
+
+        <div class="info-item">
+          <small>THƯƠNG HIỆU</small>
+          <strong>TTHO</strong>
+        </div>
+
+        <div class="info-item">
+          <small>LĨNH VỰC QUAN TÂM</small>
+          <strong>Công nghệ thông tin</strong>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIÊN HỆ -->
+<section id="contact">
+  <div class="container">
+
+    <div class="section-label">02 / CONTACT</div>
+
+    <h2>Liên hệ với tôi</h2>
+
+    <div class="contact-grid">
+
+      <a class="contact-card"
+         href="mailto:ngtantho2010@gmail.com">
+        <small>EMAIL</small>
+        <strong>ngtantho2010@gmail.com</strong>
+      </a>
+
+      <a class="contact-card"
+         href="tel:+8470884717">
+        <small>ĐIỆN THOẠI</small>
+        <strong>0708848717</strong>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- MẠNG XÃ HỘI -->
+<section id="social">
+  <div class="container">
+
+    <div class="section-label">03 / SOCIAL CONNECTION</div>
+
+    <h2>Mạng xã hội</h2>
+
+    <p class="social-description">
+      Kết nối với tôi qua các nền tảng mạng xã hội.
+    </p>
+
+    <div class="contact-grid">
+
+      <a class="contact-card"
+         href="https://facebook.com/nguyentantho2010"
+         target="_blank"
+         rel="noopener noreferrer">
+        <small>FACEBOOK</small>
+        <strong>Nguyễn Tấn Thọ ↗</strong>
+      </a>
+
+      <a class="contact-card"
+         href="https://tiktok.com/@nguyentantho_"
+         target="_blank"
+         rel="noopener noreferrer">
+        <small>TIKTOK</small>
+        <strong>@nguyentantho_ ↗</strong>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <strong>TTHO.</strong>
+    <p>© 2026 Nguyễn Tấn Thọ. Bảo lưu mọi quyền.</p>
+    <p>Personal Digital Identity.</p>
+  </div>
+</footer>
+
+<a href="#home" class="back-top" aria-label="Lên đầu trang">↑</a>
+
+</body>
+</html>
